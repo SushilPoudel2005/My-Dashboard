@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sushil Poudel — Data Science &amp; Machine Learning</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav">
+  <span class="nav-mark">SP</span>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-content">
+    <p class="eyebrow">Moscow, Idaho</p>
+    <h1 class="hero-title">Sushil Poudel</h1>
+    <p class="hero-role">Applied Mathematics &amp; Data Science</p>
+    <p class="hero-sub">I turn raw, messy data — point clouds, chemical formulas, market ticks — into
+       models that predict something real. Currently studying at the University of Idaho.</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">View projects</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+  </div>
+  <div class="hero-visual" aria-hidden="true">
+    <svg id="cloud-svg" viewBox="0 0 480 480" preserveAspectRatio="xMidYMid meet"></svg>
+    <p class="plot-caption">point cloud → structure</p>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <p class="eyebrow">About</p>
+    <h2 class="section-title">Objective</h2>
+    <div class="about-grid">
+      <p class="about-text">
+        Motivated Applied Mathematics &amp; Data Science junior at the University of Idaho with
+        hands-on experience building machine learning pipelines — from LiDAR point cloud processing
+        to predictive modeling with Random Forest and XGBoost. Skilled in Python, data-driven analysis,
+        and translating raw data into actionable insight. Seeking to apply strong quantitative and
+        programming skills to a data science or analytics role.
+      </p>
+      <dl class="info-list">
+        <div class="info-row"><dt>Degree</dt><dd>B.A. Applied Math &amp; Data Science</dd></div>
+        <div class="info-row"><dt>School</dt><dd>University of Idaho</dd></div>
+        <div class="info-row"><dt>CGPA</dt><dd>3.13 / 4.0</dd></div>
+        <div class="info-row"><dt>Email</dt><dd>sushilpoudel2000@gmail.com</dd></div>
+        <div class="info-row"><dt>Phone</dt><dd>208-874-9575</dd></div>
+        <div class="info-row"><dt>LinkedIn</dt><dd>linkedin.com/in/sushilPoudel</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="section" id="education">
+    <p class="eyebrow">Education</p>
+    <h2 class="section-title">Coursework &amp; Leadership</h2>
+    <div class="edu-card">
+      <div class="edu-head">
+        <h3>B.A. Applied Mathematics &amp; Data Science</h3>
+        <span class="edu-date">Aug 2024 – May 2029</span>
+      </div>
+      <p class="edu-place">University of Idaho · Moscow, ID · CGPA 3.13 / 4.0</p>
+      <ul class="plain-list">
+        <li>Relevant coursework: Statistics, Data Analysis, Computer Science (CS 120), Calculus I–III, Linear Algebra</li>
+        <li>Leadership: MAC Tutor, Math Assistance Center — provided academic support to 500+ students</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <p class="eyebrow">Projects</p>
+    <h2 class="section-title">Featured Work</h2>
+
+    <article class="project-card">
+      <div class="project-head">
+        <h3>Automated Tree Stem Diameter &amp; Taper Estimation</h3>
+        <span class="project-date">2024</span>
+      </div>
+      <p class="project-sub">Independent Machine Learning Project — LiDAR Point Cloud Processing</p>
+      <ul class="plain-list">
+        <li>Processed raw LiDAR point cloud data to automatically extract tree stem diameter and taper measurements, replacing manual field measurement.</li>
+        <li>Applied point cloud filtering, segmentation, and geometric fitting techniques in Python to isolate individual stems and model taper along the trunk.</li>
+        <li>Built an automated pipeline to batch-process multiple point cloud scans, improving measurement consistency and reducing manual processing time.</li>
+      </ul>
+      <ul class="tag-list">
+        <li>Python</li><li>Point Cloud Processing</li><li>Geometric Fitting</li>
+      </ul>
+    </article>
+
+    <article class="project-card">
+      <div class="project-head">
+        <h3>Mineral Property Prediction — ML Analytics</h3>
+        <span class="project-date">2024</span>
+      </div>
+      <p class="project-sub">Independent Data Science &amp; Machine Learning Project</p>
+      <ul class="plain-list">
+        <li>Built a full data science pipeline predicting mineral Hardness, Density, Transparency, Crystal System, and Industry Application using Random Forest and XGBoost models.</li>
+        <li>Engineered features by parsing chemical formulas (e.g., SiO₂ → {Si: 1, O: 2}) into weighted elemental properties using RDKit and Mendeleev, combined with data sourced from Mindat.org.</li>
+        <li>Performed exploratory data analysis and unsupervised learning, including K-Means and hierarchical clustering with PCA and t-SNE for 2D visualization.</li>
+        <li>Built classification and regression pipelines with scikit-learn's ColumnTransformer to handle mixed categorical and numerical features, comparing models via feature-importance analysis.</li>
+        <li>Developed an interactive Streamlit dashboard for filtering data, visualizing clusters and feature importances, and running live model predictions.</li>
+      </ul>
+      <ul class="tag-list">
+        <li>Random Forest</li><li>XGBoost</li><li>RDKit</li><li>Streamlit</li><li>PCA / t-SNE</li>
+      </ul>
+    </article>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <p class="eyebrow">Experience</p>
+    <h2 class="section-title">Relevant Experience</h2>
+
+    <div class="exp-row">
+      <div class="exp-head">
+        <h3>MAC Tutor — Math Assistance Center</h3>
+        <span class="exp-date">Aug 2024 – 2025</span>
+      </div>
+      <p class="exp-place">University of Idaho · Moscow, ID</p>
+      <ul class="plain-list">
+        <li>Coordinated tutoring schedules and supported onboarding of new tutors — developing strong organizational and team communication skills.</li>
+        <li>Worked closely with faculty and staff, demonstrating reliability and professionalism in an institutional setting.</li>
+      </ul>
+    </div>
+
+    <div class="exp-row">
+      <div class="exp-head">
+        <h3>Independent Stock Trader (Self-Directed)</h3>
+        <span class="exp-date">3 Years · Kathmandu, Nepal</span>
+      </div>
+      <ul class="plain-list">
+        <li>Applied data-driven analysis and disciplined, quantitative decision-making to evaluate market trends and manage risk.</li>
+        <li>Maintained organized trade logs and performance records — skills that translate directly to structured data analysis and reporting.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section" id="skills">
+    <p class="eyebrow">Skills</p>
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-cols">
+      <div class="skill-col">
+        <h3>Programming &amp; Data</h3>
+        <ul class="tag-list">
+          <li>Python</li><li>SQL</li><li>R</li><li>Tableau</li><li>Excel</li><li>HTML/CSS</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3>Machine Learning</h3>
+        <ul class="tag-list">
+          <li>Random Forest</li><li>XGBoost</li><li>scikit-learn</li><li>K-Means</li><li>PCA</li><li>t-SNE</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3>Tools &amp; Platforms</h3>
+        <ul class="tag-list">
+          <li>Streamlit</li><li>RDKit</li><li>Mendeleev</li><li>Google Workspace</li><li>MS Office</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cert-block">
+      <h3>Certifications &amp; Training</h3>
+      <ul class="plain-list">
+        <li>Networking Basics — CISCO / CCNA Networking Academy (2024)</li>
+        <li>Python Basics — CISCO Networking Academy / OpenEDG Python Institute (2024)</li>
+        <li>Machine Learning &amp; Data Science — Completed coursework and independent project portfolio</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section--contact" id="contact">
+    <p class="eyebrow">Contact</p>
+    <h2 class="section-title">Let's Talk</h2>
+    <p class="contact-sub">Open to data science, analytics, and machine learning opportunities.</p>
+    <div class="contact-links">
+      <a href="mailto:sushilpoudel2000@gmail.com" class="btn btn-primary">sushilpoudel2000@gmail.com</a>
+      <a href="tel:2088749575" class="btn btn-ghost">208-874-9575</a>
+      <a href="https://linkedin.com/in/sushilPoudel" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© 2026 Sushil Poudel. All rights reserved.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
